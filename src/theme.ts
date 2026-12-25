@@ -11,7 +11,7 @@ export function tinselColours(index: number) {
   return themes[index].tinsel ?? themes[index].accents;
 }
 
-export const initialTheme = 4;
+export const initialTheme = 0;
 export const transitionMs = 780;
 export type Accent = 0 | 1 | 2;
 export type Tool = 'tinsel' | 'bauble' | 'shake';
